@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WS BATTLE - Pakistan's Best Tournament App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0f172a;
+            color: white;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+
+        .btn-download {
+            background: linear-gradient(90deg, #2563eb 0%, #3b82f6 100%);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.5);
+        }
+
+        .card {
+            background: rgba(30, 41, 59, 0.5);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="py-6 px-4 md:px-12 flex justify-between items-center border-b border-white/10">
+        <div class="flex items-center space-x-2">
+            <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center font-bold text-xl">WS</div>
+            <span class="text-2xl font-bold tracking-tight">BATTLE</span>
+        </div>
+        <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-400">
+            <a href="#" class="hover:text-white transition">Home</a>
+            <a href="#how-it-works" class="hover:text-white transition">How it Works</a>
+            <a href="#faq" class="hover:text-white transition">FAQ</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient py-16 px-4 md:py-24">
+        <div class="max-w-6xl mx-auto flex flex-col items-center text-center">
+            <img src="https://res.cloudinary.com/dhhbpczhn/image/upload/v1768025374/IMG-20260104-WA0057_uen8op.jpg" 
+                 alt="WS BATTLE App" 
+                 class="w-32 h-32 rounded-3xl mb-8 shadow-2xl border-4 border-blue-500/30"
+                 onerror="this.src='https://via.placeholder.com/128?text=WS+BATTLE'">
+            
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+                Welcome to <span class="text-blue-500">WS BATTLE</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 mb-10 max-w-2xl">
+                PAKISTAN'S BEST TOURNAMENT APP. Play Free Fire, PUBG, and more. 
+                Win rewards and withdraw in minutes!
+            </p>
+
+            <!-- Main Download Link -->
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="https://www.mediafire.com/file/u3rywiu19ez3lr6/ws_battle.apk/file" 
+                   target="_blank"
+                   class="btn-download px-8 py-4 rounded-full text-lg font-bold flex items-center justify-center space-x-3">
+                    <i class="fa-brands fa-android text-2xl"></i>
+                    <span>DOWNLOAD APK NOW</span>
+                </a>
+                <a href="https://whatsapp.com/channel/0029VbBmn1089infTDD8oq3s" 
+                   target="_blank"
+                   class="bg-green-600 hover:bg-green-700 px-8 py-4 rounded-full text-lg font-bold flex items-center justify-center space-x-3 transition">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>JOIN WHATSAPP</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 px-4 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="card p-8 rounded-2xl text-center">
+            <div class="w-16 h-16 bg-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i class="fa-solid fa-bolt text-blue-500 text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Fast Withdraw</h3>
+            <p class="text-gray-400">Paisa within 30 minutes — No delays, 100% secure.</p>
+        </div>
+        <div class="card p-8 rounded-2xl text-center">
+            <div class="w-16 h-16 bg-purple-500/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i class="fa-solid fa-gamepad text-purple-500 text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3">24/7 Tournaments</h3>
+            <p class="text-gray-400">Rozana matches, non-stop action across all popular games.</p>
+        </div>
+        <div class="card p-8 rounded-2xl text-center">
+            <div class="w-16 h-16 bg-yellow-500/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i class="fa-solid fa-trophy text-yellow-500 text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Big Rewards</h3>
+            <p class="text-gray-400">Win coins, cash, and recognition in the gaming community.</p>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-20 bg-slate-900/50 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">How It Works</h2>
+            <div class="space-y-8">
+                <div class="flex items-start space-x-4">
+                    <div class="bg-blue-600 w-8 h-8 rounded-full flex-shrink-0 flex items-center justify-center font-bold">1</div>
+                    <div>
+                        <h4 class="text-xl font-semibold">Download & Register</h4>
+                        <p class="text-gray-400">Click the download button above to get the APK and create your account.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <div class="bg-blue-600 w-8 h-8 rounded-full flex-shrink-0 flex items-center justify-center font-bold">2</div>
+                    <div>
+                        <h4 class="text-xl font-semibold">Join Tournament</h4>
+                        <p class="text-gray-400">Select your favorite game (FF, PUBG) and join a match lobby.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <div class="bg-blue-600 w-8 h-8 rounded-full flex-shrink-0 flex items-center justify-center font-bold">3</div>
+                    <div>
+                        <h4 class="text-xl font-semibold">Win & Withdraw</h4>
+                        <p class="text-gray-400">Play your best, win the prize, and withdraw cash instantly via Easypaisa/JazzCash.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 px-4 max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+        <div class="space-y-4">
+            <details class="card p-4 rounded-xl cursor-pointer">
+                <summary class="font-semibold text-lg list-none flex justify-between items-center">
+                    Withdraw kitne time me hota hai?
+                    <i class="fa-solid fa-chevron-down text-sm"></i>
+                </summary>
+                <p class="mt-3 text-gray-400">WS BATTLE par withdraw sirf 30 minutes me process hota hai — fast aur secure.</p>
+            </details>
+            <details class="card p-4 rounded-xl cursor-pointer">
+                <summary class="font-semibold text-lg list-none flex justify-between items-center">
+                    Is it only for Free Fire?
+                    <i class="fa-solid fa-chevron-down text-sm"></i>
+                </summary>
+                <p class="mt-3 text-gray-400">No, you can play Free Fire, PUBG, and many more popular mobile games.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-4 border-t border-white/10 text-center">
+        <div class="flex justify-center space-x-6 mb-8 text-2xl text-gray-400">
+            <a href="https://youtube.com/@saimff92" class="hover:text-red-500 transition"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://whatsapp.com/channel/0029VbBmn1089infTDD8oq3s" class="hover:text-green-500 transition"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+        <p class="text-gray-500 text-sm">© 2026 WS BATTLE. All Rights Reserved.</p>
+        <p class="text-gray-600 text-xs mt-2">Powered by WS BATTLE Team</p>
+    </footer>
+
+</body>
+</html>
